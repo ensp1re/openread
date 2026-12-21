@@ -1,9 +1,10 @@
 {
   "schemaVersion": 2,
-  "skillVersion": "2.0.0",
+  "skillVersion": "2.5.0",
   "files": {
-    "scripts/harness.py": "a569185229ae83f6ed790d069513e0c35f406e15a77cb21e71b27b8e27eadbee",
-    "AGENTS.md#harness": "cfb04069fa14603166f34f469d113fa6de9d58213907da5d0288fc2b918accda"
+    "scripts/harness.py": "73307fd4bdf43b253d48f8d4f5901c65bb212b9a3cad98de877f666dada5329f",
+    "scripts/check-docs.py": "6a20e7bf71afee056a5b5d74cb1e5e3279bdad0a54008550bcc749a7d86764d1",
+    "AGENTS.md#harness": "9abd2ff25cb85f45622096f13be0eddec91dc8bdbba47d14e391ca3a97f149f7"
   },
-  "updatedAt": "2026-09-16T21:28:32Z"
+  "updatedAt": "2026-12-21T22:04:04Z"
 }
