@@ -2,6 +2,15 @@
   "schemaVersion": 2,
   "checks": [
     {
+      "id": "docs",
+      "argv": [
+        "python3",
+        "scripts/check-docs.py"
+      ],
+      "required": true,
+      "precommit": true
+    },
+    {
       "id": "lint",
       "argv": [
         "pnpm",
@@ -145,5 +154,8 @@
       ],
       "timeoutSeconds": 900
     }
-  ]
+  ],
+  "docs": {
+    "fileMaxBytes": 15000
+  }
 }
